@@ -1,0 +1,56 @@
+# =========================================================================
+# 🩺 智慧化部門資源排程與 SOP 管理系統 (Smart Medical Scheduling System)
+# 企業級 .gitignore 版本控制排除清單 (全手動建置專屬)
+# =========================================================================
+
+# --- 1. Python 虛擬環境與環境變數 (絕對不能 Commit) ---
+venv/
+.venv/
+ENV/
+env/
+.env
+.venv
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- 2. Python 編譯快取與條碼檔 (就是你剛才看到的快取) ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- 3. Django 本地資料庫與靜態蒐集產物 ---
+# 本地開發用 SQLite 資料庫實體必須排除，團隊協作時才不會互相覆蓋資料
+db.sqlite3
+db.sqlite3-journal
+
+# 執行 collectstatic 時自動生成的正式環境靜態檔案目錄
+staticfiles/
+media/
+_media/
+
+# 系統日誌
+*.log
+
+# --- 4. 測試工具與效能分析產物 (Pytest 專屬) ---
+.pytest_cache/
+.coverage
+htmlcov/
+flake8
+.mpstats
+
+# --- 5. 開發工具與作業系統暫存檔 (VS Code / Mac / Windows) ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# --- 6. 其他不必要的檔案 (根據專案需求調整) ---
+# 例如：本地測試資料、敏感資訊檔案等
